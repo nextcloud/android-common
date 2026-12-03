@@ -110,4 +110,10 @@
     <string name="login_flow_error_browser_unavailable_description">Install or enable a web browser to log in.</string>
     <string name="login_flow_error_invalid_qr_code_title">Invalid QR code</string>
     <string name="login_flow_error_invalid_qr_code_description">Scan the QR code shown in Personal settings under Security on your server.</string>
+
+    <string name="account_chooser_add_account">Add account</string>
+    <string name="account_chooser_manage_accounts">Manage accounts</string>
+    <string name="account_chooser_current_account">Current account</string>
+    <string name="account_chooser_sso_badge">Files app</string>
+    <string name="account_chooser_sso_description">Signed in through the Files app</string>
 </resources>
