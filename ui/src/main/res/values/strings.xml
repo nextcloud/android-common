@@ -84,4 +84,30 @@
 
     <string name="share_view_invited_category_title">Invited people</string>
     <string name="share_view_anyone_category_title">Anyone</string>
+
+    <string name="login_flow_server_address_label">Server address</string>
+    <string name="login_flow_server_address_placeholder" translatable="false">cloud.example.com</string>
+    <string name="login_flow_server_address_hint">The address you use to open Nextcloud in a web browser</string>
+    <string name="login_flow_log_in">Log in</string>
+    <string name="login_flow_scan_qr_code">Scan QR code</string>
+    <string name="login_flow_error_empty">Enter a server address</string>
+    <string name="login_flow_error_unsupported_scheme">Only http and https addresses are supported</string>
+    <string name="login_flow_error_malformed">Invalid server address</string>
+    <string name="login_flow_insecure_title">Unencrypted connection</string>
+    <string name="login_flow_insecure_message">%1$s does not use an encrypted connection. Others on the network might be able to read your password and data.</string>
+    <string name="login_flow_insecure_confirm">Connect anyway</string>
+    <string name="login_flow_starting">Connecting to server…</string>
+    <string name="login_flow_waiting_title">Continue in the browser</string>
+    <string name="login_flow_waiting_description">Log in and grant access in the browser. You will return here automatically once you are done.</string>
+    <string name="login_flow_reopen_login_page">Open login page again</string>
+    <string name="login_flow_completed">Logging in…</string>
+    <string name="login_flow_retry">Try again</string>
+    <string name="login_flow_error_server_unreachable_title">Could not connect to server</string>
+    <string name="login_flow_error_server_unreachable_description">Check the server address and your network connection.</string>
+    <string name="login_flow_error_timed_out_title">Login timed out</string>
+    <string name="login_flow_error_timed_out_description">Access was not granted in time. Try again to open a new login page.</string>
+    <string name="login_flow_error_browser_unavailable_title">No browser found</string>
+    <string name="login_flow_error_browser_unavailable_description">Install or enable a web browser to log in.</string>
+    <string name="login_flow_error_invalid_qr_code_title">Invalid QR code</string>
+    <string name="login_flow_error_invalid_qr_code_description">Scan the QR code shown in Personal settings under Security on your server.</string>
 </resources>
