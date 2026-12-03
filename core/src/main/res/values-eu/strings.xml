@@ -9,6 +9,11 @@
 <resources>
     <!-- relative time less than 1 minute using the term: Now -->
     <string name="date_formatting_now">Orain</string>
+    <!-- relative time in minutes, less than 1 hour, i.e. 1m, 5m, 59m -->
+    <plurals name="date_formatting_relative_minutes">
+        <item quantity="one">%dm </item>
+        <item quantity="other">%dm</item>
+    </plurals>
     <!-- relative time in hours, less than 1 day, i.e. 1h, 5h, 23h -->
     <plurals name="date_formatting_relative_hours">
         <item quantity="one">Ordu %d</item>
@@ -16,6 +21,7 @@
     </plurals>
 
     <string name="ecosystem_null_account">Kontua falta da. Ezin da aplikazioa ireki.</string>
+    <string name="ecosystem_wrong_intent">Ezin da ekintza burutu: ustekabeko datuak jaso dira</string>
     <string name="ecosystem_received_account_invalid">Jasotako kontua baliogabea da.</string>
     <string name="ecosystem_invalid_account">Kontuaren formatu baliogabea. Posta elektronikoa izan behar du.</string>
     <string name="ecosystem_app_not_found">Aplikazioa ez dago instalatuta. Biltegira birbideratzen…</string>
