@@ -122,6 +122,7 @@
             <trusting group="com.google.devtools.ksp" name="symbol-processing-api" version="2.1.10-1.0.31"/>
             <trusting group="com.google.devtools.ksp" name="symbol-processing-api" version="2.1.21-2.0.2"/>
             <trusting group="com.google.devtools.ksp" name="symbol-processing-api" version="2.2.20-2.0.3"/>
+            <trusting group="com.google.devtools.ksp" name="symbol-processing-api" version="2.3.12"/>
             <trusting group="com.google.devtools.ksp" name="symbol-processing-api" version="2.3.7"/>
          </trusted-key>
          <trusted-key id="2820DE9F95EC4043E616B735FA5C18CFB74EC7C6" group="com.diffplug.spotless"/>
@@ -244,6 +245,7 @@
          <trusted-key id="8E3A02905A1AE67E7B0F9ACD3967D4EDA591B991" group="org.jetbrains.kotlinx" name="kotlinx-html-jvm" version="0.8.1"/>
          <trusted-key id="90EE19787A7BCF6FD37A1E9180C08B1C29100955" group="com.squareup" name="javawriter"/>
          <trusted-key id="95115197C5227C0887299D000F9FE62F88E938D8" group="com.google.dagger"/>
+         <trusted-key id="97C1ED6ABAA8AADC75F49FAFF8AA8FC31B5A274B" group="com.google.dagger"/>
          <trusted-key id="9E3044071B758EBCB7E45673700E4F39BC05364B">
             <trusting group="org.eclipse.platform" name="org.eclipse.osgi" version="3.18.300"/>
             <trusting group="org.eclipse.platform" name="org.eclipse.osgi" version="3.18.500"/>
