@@ -36,5 +36,9 @@ data class Recipient(
         const val TOKEN_RECIPIENT_CLASS = """OC\Core\Sharing\Recipient\TokenShareRecipientType"""
     }
 
+    /** Reaches people through a link: a public link, or a link sent by email. */
+    val isLink: Boolean
+        get() = clazz == TOKEN_RECIPIENT_CLASS || clazz == EMAIL_RECIPIENT_CLASS
+
     fun isSameAs(other: Recipient): Boolean = clazz == other.clazz && value == other.value && instance == other.instance
 }

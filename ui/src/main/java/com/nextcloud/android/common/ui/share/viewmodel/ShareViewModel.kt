@@ -60,7 +60,9 @@ import kotlin.time.Duration.Companion.seconds
 class ShareViewModel(
     private val repository: ShareRepository,
     private val sourceId: String,
-    savedStateHandle: SavedStateHandle
+    savedStateHandle: SavedStateHandle,
+    /** False when the app's policy forbids links (for example a managed configuration): only invited people. */
+    val allowLinks: Boolean = true
 ) : ViewModel() {
     companion object {
         private const val SEARCH_DEBOUNCE_DELAY = 300L
@@ -106,6 +108,8 @@ class ShareViewModel(
     private val pendingUpdateJobs = mutableSetOf<Job>()
 
     val searchQuery: StateFlow<String> = savedState.searchQuery
+
+    val shareCategories: List<ShareCategory> = ShareCategory.available(allowLinks)
 
     @OptIn(FlowPreview::class, ExperimentalCoroutinesApi::class)
     val recipientSearchResults: StateFlow<List<Recipient>> =
@@ -164,7 +168,8 @@ class ShareViewModel(
 
     private suspend fun searchRecipients(query: String): List<Recipient> {
         val result = repository.fetchRecipients(null, query, RECIPIENT_SEARCH_LIMIT, RECIPIENT_SEARCH_OFFSET)
-        return (result as? NetworkResult.Success)?.data ?: emptyList()
+        val recipients = (result as? NetworkResult.Success)?.data ?: emptyList()
+        return if (allowLinks) recipients else recipients.filterNot { it.isLink }
     }
     // endregion
 
@@ -290,6 +295,7 @@ class ShareViewModel(
     fun selectCategory(category: ShareCategory, share: Share) {
         when (category) {
             ShareCategory.Anyone -> {
+                if (!allowLinks) return
                 removeRecipients(share) { it.clazz != Recipient.TOKEN_RECIPIENT_CLASS }
                 if (share.recipients.none { it.clazz == Recipient.TOKEN_RECIPIENT_CLASS }) {
                     addRecipient(
