@@ -15,8 +15,11 @@ import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewmodel.CreationExtras
 import com.nextcloud.android.common.ui.share.repository.ShareRepository
 
-class ShareViewModelFactory(private val sourceId: String, private val repositoryProvider: () -> ShareRepository) :
-    ViewModelProvider.Factory {
+class ShareViewModelFactory(
+    private val sourceId: String,
+    private val allowLinks: Boolean = true,
+    private val repositoryProvider: () -> ShareRepository
+) : ViewModelProvider.Factory {
     @Suppress("UNCHECKED_CAST")
     override fun <T : ViewModel> create(modelClass: Class<T>, extras: CreationExtras): T {
         require(modelClass.isAssignableFrom(ShareViewModel::class.java)) {
@@ -24,6 +27,6 @@ class ShareViewModelFactory(private val sourceId: String, private val repository
         }
 
         val savedStateHandle: SavedStateHandle = extras.createSavedStateHandle()
-        return ShareViewModel(repositoryProvider(), sourceId, savedStateHandle) as T
+        return ShareViewModel(repositoryProvider(), sourceId, savedStateHandle, allowLinks) as T
     }
 }
