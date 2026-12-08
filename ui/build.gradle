@@ -69,6 +69,12 @@ dependencies {
     implementation "androidx.lifecycle:lifecycle-runtime-compose:$lifecycleVersion"
     // endregion
 
+    // region maps (MapLibre Compose with OpenFreeMap, as Talk); the OpenGL ES runtime, as the Vulkan one would
+    // need a Vulkan-capable device
+    api("org.maplibre.compose:maplibre-compose:$maplibreComposeVersion")
+    implementation("org.maplibre.compose:maplibre-compose-runtime-opengl-android:$maplibreComposeVersion")
+    // endregion
+
     implementation("io.coil-kt.coil3:coil-compose:$coilVersion")
     implementation("io.coil-kt.coil3:coil-network-okhttp:$coilVersion")
     implementation("io.coil-kt.coil3:coil-svg:$coilVersion")
