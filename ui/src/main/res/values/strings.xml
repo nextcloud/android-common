@@ -43,6 +43,7 @@
     <string name="share_view_create_error_message">Failed to create share.</string>
     <string name="share_view_update_error_message">Failed to update share.</string>
 
+    <string name="share_view_open_share">Share settings</string>
     <string name="share_view_recipients_expand">Show recipients</string>
     <string name="share_view_recipients_collapse">Hide recipients</string>
     <string name="share_view_recipients_overflow">+%1$d</string>
