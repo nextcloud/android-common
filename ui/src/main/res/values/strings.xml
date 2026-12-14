@@ -39,6 +39,7 @@
 
     <string name="share_view_fetch_error_message">Failed to fetch shares.</string>
     <string name="share_view_fetch_error_description">Pull down to try again.</string>
+    <string name="content_unavailable_try_again">Try again</string>
     <string name="share_view_delete_error_message">Failed to remove share.</string>
     <string name="share_view_create_error_message">Failed to create share.</string>
     <string name="share_view_update_error_message">Failed to update share.</string>
