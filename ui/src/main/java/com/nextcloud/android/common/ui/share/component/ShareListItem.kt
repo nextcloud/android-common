@@ -135,7 +135,10 @@ private fun ShareItemLeadingContent(share: Share, isExpanded: Boolean) {
 @Composable
 private fun ShareItemTrailingIcon(state: ShareListItemState, actions: ShareListItemActions) {
     if (!state.share.hasMultipleRecipients) {
-        ShareTrailingIcon(onClick = { actions.onSelectShare(state.share) })
+        ShareTrailingIcon(
+            contentDescription = stringResource(R.string.share_view_open_share),
+            onClick = { actions.onSelectShare(state.share) }
+        )
         return
     }
 
