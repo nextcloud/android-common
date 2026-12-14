@@ -106,7 +106,7 @@ fun AddOrEditShareBottomSheet(
     val scope = rememberCoroutineScope()
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val dismissSheet = { viewModel.dismissActiveShare(share.id) }
-    val categories = remember { ShareCategory.entries.toList() }
+    val categories = viewModel.shareCategories
     var selectedCategory by rememberSaveable(share.id) {
         mutableStateOf(if (share.belongsAnyoneTab) ShareCategory.Anyone else ShareCategory.Invited)
     }
@@ -231,7 +231,7 @@ private fun ShareCategorySelector(
     onCategorySelected: (ShareCategory) -> Unit
 ) {
     // only allow user to select between taps if it is draft share
-    if (share.shareState != ShareState.DRAFT) return
+    if (share.shareState != ShareState.DRAFT || categories.size < 2) return
 
     SingleChoiceSegmentedButtonRow(
         modifier = Modifier

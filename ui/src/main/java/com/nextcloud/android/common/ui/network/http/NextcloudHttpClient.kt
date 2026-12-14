@@ -36,14 +36,19 @@ class NextcloudHttpClient private constructor(
         private const val OCS_OK = "ok"
         private const val OCS_FAILURE = "failure"
 
-        fun create(credentials: ServerCredentials): NextcloudHttpClient {
+        /**
+         * Creates a client for [credentials]. Apps with their own HTTP stack (certificate trust, Single Sign-On
+         * through the Files app) pass it as [baseClient]: its interceptors then run after the authentication headers
+         * are set, so they can replace or drop them.
+         */
+        fun create(credentials: ServerCredentials, baseClient: OkHttpClient? = null): NextcloudHttpClient {
+            val builder = baseClient?.newBuilder() ?: OkHttpClient.Builder()
+            builder.interceptors().add(0, AuthInterceptor(credentials))
             val okHttpClient =
-                OkHttpClient
-                    .Builder()
+                builder
                     .connectTimeout(CONNECT_TIMEOUT_SECONDS, TimeUnit.SECONDS)
                     .readTimeout(READ_TIMEOUT_SECONDS, TimeUnit.SECONDS)
                     .writeTimeout(WRITE_TIMEOUT_SECONDS, TimeUnit.SECONDS)
-                    .addInterceptor(AuthInterceptor(credentials))
                     .build()
 
             return NextcloudHttpClient(okHttpClient, credentials, NextcloudHttpClientLogger(BuildConfig.DEBUG))

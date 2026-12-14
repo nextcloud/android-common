@@ -28,4 +28,9 @@ enum class ShareCategory(val titleId: Int, val iconId: Int) {
 
     val sendActionIcon
         get() = if (this == Invited) Icons.AutoMirrored.Filled.Send else Icons.Default.Share
+
+    companion object {
+        /** The categories a new share can have; [Anyone] (a public link) only when links are allowed. */
+        fun available(allowLinks: Boolean): List<ShareCategory> = if (allowLinks) entries.toList() else listOf(Invited)
+    }
 }

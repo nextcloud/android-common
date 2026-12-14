@@ -89,8 +89,13 @@ private val ExpandedShareIdsSaver = listSaver<Set<String>, String>(
     restore = { it.toSet() }
 )
 
+/**
+ * The share screen for one file or folder, for apps whose UI is Compose: shares of the source, adding and editing
+ * them. Create [viewModel] with [ShareViewModelFactory]; [internalLink] is the link copied for invited people.
+ * Needs a server with the Sharing API (`SharingCapabilities.isUnifiedShareEnabled`).
+ */
 @Composable
-private fun ShareScreen(internalLink: String, viewModel: ShareViewModel) {
+fun ShareScreen(viewModel: ShareViewModel, internalLink: String, modifier: Modifier = Modifier) {
     val errorMessageId by viewModel.errorMessageId.collectAsStateWithLifecycle()
     val screenState by viewModel.state.collectAsStateWithLifecycle()
     val activeShare by viewModel.activeShare.collectAsStateWithLifecycle()
@@ -110,6 +115,7 @@ private fun ShareScreen(internalLink: String, viewModel: ShareViewModel) {
     }
 
     Scaffold(
+        modifier = modifier,
         floatingActionButton = {
             FloatingActionButton(
                 onClick = { viewModel.createDraftShare() }
@@ -315,7 +321,7 @@ fun ComposeView.initShareScreen(
         MaterialTheme(
             colorScheme = colorScheme,
             content = {
-                ShareScreen(internalLink, viewModel)
+                ShareScreen(viewModel, internalLink)
             }
         )
     }
