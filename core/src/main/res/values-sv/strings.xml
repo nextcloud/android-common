@@ -20,10 +20,10 @@
         <item quantity="other">%d h</item>
     </plurals>
 
-    <string name="ecosystem_null_account">Konto saknas. Det går inte att öppna appen.</string>
+    <string name="ecosystem_null_account">Kontot saknas. Det går inte att öppna appen.</string>
     <string name="ecosystem_wrong_intent">Det går inte att slutföra åtgärden: oväntade data togs emot</string>
     <string name="ecosystem_received_account_invalid">Det mottagna kontot är ogiltigt.</string>
     <string name="ecosystem_invalid_account">Ogiltigt kontoformat. Kontot måste vara en e-postadress.</string>
-    <string name="ecosystem_app_not_found">Appen är inte installerad. Omdirigerar till appbutiken …</string>
+    <string name="ecosystem_app_not_found">Appen är inte installerad. Omdirigerar till appbutiken…</string>
     <string name="ecosystem_store_open_failed">Det går inte att öppna appbutiken. Installera appen manuellt.</string>
 </resources>
