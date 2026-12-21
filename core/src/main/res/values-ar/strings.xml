@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~  Nextcloud Android Common Library
+  ~ 
+  ~ SPDX-FileCopyrightText: 2026 Alper Ozturk <alper.ozturk@nextcloud.com>
+  ~ SPDX-FileCopyrightText: 2025 Nextcloud GmbH and Nextcloud contributors
+  ~ SPDX-License-Identifier: MIT
+-->
+<resources>
+    <!-- relative time less than 1 minute using the term: Now -->
+    <string name="date_formatting_now">الآن</string>
+    <!-- relative time in minutes, less than 1 hour, i.e. 1m, 5m, 59m -->
+    <plurals name="date_formatting_relative_minutes">
+        <item quantity="zero">%dد</item>
+        <item quantity="one">%dد</item>
+        <item quantity="two">%dد</item>
+        <item quantity="few">%dد</item>
+        <item quantity="many">%dد</item>
+        <item quantity="other">%dد</item>
+    </plurals>
+    <!-- relative time in hours, less than 1 day, i.e. 1h, 5h, 23h -->
+    <plurals name="date_formatting_relative_hours">
+        <item quantity="zero">%dس</item>
+        <item quantity="one">%dس</item>
+        <item quantity="two">%dس</item>
+        <item quantity="few">%dس</item>
+        <item quantity="many">%dس</item>
+        <item quantity="other">%dس</item>
+    </plurals>
+
+    <string name="ecosystem_null_account">الحساب مفقود. تعذّر فتح التطبيق.</string>
+    <string name="ecosystem_wrong_intent">تعذّر إكمال الإجراء: تم استلام بيانات غير متوقعة</string>
+    <string name="ecosystem_received_account_invalid">الحساب المُستلَم غير صالح.</string>
+    <string name="ecosystem_invalid_account">تنسيق الحساب غير صالح. يجب أن يكون بريدًا إلكترونيًا.</string>
+    <string name="ecosystem_app_not_found">التطبيق غير مثبّت. جارٍ التحويل إلى المتجر…</string>
+    <string name="ecosystem_store_open_failed">تعذّر فتح متجر التطبيقات. يرجى التثبيت يدويًا.</string>
+</resources>
