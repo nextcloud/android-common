@@ -9,6 +9,10 @@
 <resources>
     <!-- relative time less than 1 minute using the term: Now -->
     <string name="date_formatting_now">ตอนนี้</string>
+    <!-- relative time in minutes, less than 1 hour, i.e. 1m, 5m, 59m -->
+    <plurals name="date_formatting_relative_minutes">
+        <item quantity="other">%d นาที</item>
+    </plurals>
     <!-- relative time in hours, less than 1 day, i.e. 1h, 5h, 23h -->
     <plurals name="date_formatting_relative_hours">
         <item quantity="other">%d ชั่วโมง</item>
@@ -18,6 +22,6 @@
     <string name="ecosystem_wrong_intent">ไม่สามารถดำเนินการให้เสร็จสมบูรณ์ได้: ได้รับข้อมูลที่ไม่คาดคิด</string>
     <string name="ecosystem_received_account_invalid">บัญชีที่ได้รับไม่ถูกต้อง</string>
     <string name="ecosystem_invalid_account">รูปแบบบัญชีไม่ถูกต้อง ต้องเป็นอีเมล</string>
-    <string name="ecosystem_app_not_found">แอปไม่ได้ติดตั้ง ระบบกำลังนำไปยังร้านค้าแอป…</string>
-    <string name="ecosystem_store_open_failed">ไม่สามารถเปิดแอปสโตร์ได้ โปรดติดตั้งด้วยตนเอง</string>
+    <string name="ecosystem_app_not_found">ยังไม่ได้ติดตั้งแอป กำลังนำไปยังร้านค้าแอป…</string>
+    <string name="ecosystem_store_open_failed">ไม่สามารถเปิดร้านค้าแอปได้ โปรดติดตั้งด้วยตนเอง</string>
 </resources>
