@@ -18,10 +18,10 @@
         <item quantity="other">%d ชั่วโมง</item>
     </plurals>
 
-    <string name="ecosystem_null_account">ไม่พบบัญชีผู้ใช้ ไม่สามารถเปิดแอปได้</string>
-    <string name="ecosystem_wrong_intent">ไม่สามารถดำเนินการให้เสร็จสมบูรณ์ได้: ได้รับข้อมูลที่ไม่คาดคิด</string>
+    <string name="ecosystem_null_account">ไม่มีบัญชี ไม่สามารถเปิดแอปได้</string>
+    <string name="ecosystem_wrong_intent">ดำเนินการให้เสร็จสิ้นไม่ได้: ได้รับข้อมูลที่ไม่คาดคิด</string>
     <string name="ecosystem_received_account_invalid">บัญชีที่ได้รับไม่ถูกต้อง</string>
     <string name="ecosystem_invalid_account">รูปแบบบัญชีไม่ถูกต้อง ต้องเป็นอีเมล</string>
-    <string name="ecosystem_app_not_found">ยังไม่ได้ติดตั้งแอป กำลังนำไปยังร้านค้าแอป…</string>
+    <string name="ecosystem_app_not_found">ยังไม่ได้ติดตั้งแอป กำลังเปลี่ยนเส้นทางไปยังร้านค้า…</string>
     <string name="ecosystem_store_open_failed">ไม่สามารถเปิดร้านค้าแอปได้ โปรดติดตั้งด้วยตนเอง</string>
 </resources>
